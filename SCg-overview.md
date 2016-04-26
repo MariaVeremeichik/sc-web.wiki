@@ -22,19 +22,19 @@
   * ![tool-pair](https://cloud.githubusercontent.com/assets/15002134/14769305/e3d501cc-0a5e-11e6-9dda-5a72d8eb08b5.png) - отвечает за переключение курсора мыши в режим создания SCg-дуг.  
   * ![tool-bus](https://cloud.githubusercontent.com/assets/15002134/14769303/df63a2f6-0a5e-11e6-83f6-930911bf4519.png) - отвечает за переключение курсора мыши в режим создания SCg-шин.  
   * ![tool-contour](https://cloud.githubusercontent.com/assets/15002134/14769331/4172b810-0a5f-11e6-8ae6-d516e2306f56.png) - отвечает за переключение курсора мыши в режим создания SCg-контура.
-  * ![tool-link](https://cloud.githubusercontent.com/assets/15002134/14769414/540a4b18-0a60-11e6-9cc1-0797e009e2ee.png) - отвечает за переключение курсора в режим создания SCg-ссылок.
+  * ![tool-link](https://cloud.githubusercontent.com/assets/15002134/14835528/e431663c-0c12-11e6-8cfd-3c2598e283ef.png) - отвечает за переключение курсора в режим создания SCg-ссылок.
   * ![tool-delete](https://cloud.githubusercontent.com/assets/15002134/14769374/5984ccb8-0a5f-11e6-8f47-4a1ba4250e40.png) - отвечает за скрытие выделенного SCg-объекта с поля SCg редактора. 
   * ![tool-zoom-in](https://cloud.githubusercontent.com/assets/15002134/14769308/e93ca9d0-0a5e-11e6-91f7-bbb831f17dc6.png) - отвечает за масштабирование изображения(увеличивает картинку).
   * ![tool-zoom-out](https://cloud.githubusercontent.com/assets/15002134/14769309/eb0178a4-0a5e-11e6-83f4-d860d7510124.png)-отвечает за масштабирование изображения(уменьшает картинку).
-  * ![tool-integrate](https://cloud.githubusercontent.com/assets/15002134/14769294/b5c68e04-0a5e-11e6-8e30-97cd03dd2bec.png) - отвечает за занесение добавленной информации в базу знаний.
-  * ![tool-open](https://cloud.githubusercontent.com/assets/15002134/14769304/e1919858-0a5e-11e6-8e0e-02902132a937.png) - отвечает за открытие файла для редактирования в SCg-редакторе.    
+  * ![tool-integrate](https://cloud.githubusercontent.com/assets/15002134/14835531/e4725764-0c12-11e6-8c2f-a1d43b9bcecc.png) - отвечает за занесение добавленной информации в базу знаний.
+  * ![tool-open](https://cloud.githubusercontent.com/assets/15002134/14835530/e46ab4dc-0c12-11e6-8365-970c7e37f122.png) - отвечает за открытие файла для редактирования в SCg-редакторе.    
 
 
    При создании нового объекта в панели инструментов появляются и становятся доступными следующие кнопки:
  
   * ![tool-change-idtf](https://cloud.githubusercontent.com/assets/15002134/14769411/4d2af0ea-0a60-11e6-9604-c600298d14e6.png)-отвечает за задание идентификатора SCg-узлу/SCg-контуру.
-  * ![tool-change-type](https://cloud.githubusercontent.com/assets/15002134/14769412/500d1450-0a60-11e6-9b64-08fcd0f9e1d2.png) - отвечает за изменение типа SCg-узла/SCg-дуги.
-  * ![tool-set-content](https://cloud.githubusercontent.com/assets/15002134/14769415/57ce3dfe-0a60-11e6-88da-d64b613972e6.png) - отвечает за задание содержимого SCg-ссылки.  
+  * ![tool-change-type](https://cloud.githubusercontent.com/assets/15002134/14835499/b7478bd8-0c12-11e6-9629-4dcf3d69ab44.png) - отвечает за изменение типа SCg-узла/SCg-дуги.
+  * ![tool-set-content](https://cloud.githubusercontent.com/assets/15002134/14835500/b78062fa-0c12-11e6-8c17-6ec6798badad.png) - отвечает за задание содержимого SCg-ссылки.  
   
 
    В центральной части SCg-редактора находится поле редактирования, которое служит для отображения существующих SCg-объектов, а также для создания новых SCg-объектов.
