@@ -43,7 +43,8 @@
     ![field](https://cloud.githubusercontent.com/assets/15002134/14834160/9a8b786c-0c0b-11e6-9257-59b149ca5349.png)    
 
     Слева, в левой части экрана находится история посещений, которая помогает быстрее найти понятия, которые уже были посещены за текущий сеанс:
-![default](https://cloud.githubusercontent.com/assets/15002134/14770581/a825c872-0a7d-11e6-9601-1b590aaeaa39.png)
+![default](https://cloud.githubusercontent.com/assets/15002134/14835023/537a79aa-0c10-11e6-968c-593a794b08e6.png)
+
 
 Также в SCg-редакторе для ускорения процесса обработки зарезервированы горячие клавиши. Ниже в таблице представлен список, сопоставляющий комбинации клавиш с действиями:    
 ![default](https://cloud.githubusercontent.com/assets/15002134/14771091/c3690ac6-0a88-11e6-9e66-bdbb72e641b7.png)
