@@ -23,6 +23,8 @@
   * ![tool-bus](https://cloud.githubusercontent.com/assets/15002134/14769303/df63a2f6-0a5e-11e6-83f6-930911bf4519.png) - отвечает за переключение курсора мыши в режим создания SCg-шин.  
   * ![tool-contour](https://cloud.githubusercontent.com/assets/15002134/14769331/4172b810-0a5f-11e6-8ae6-d516e2306f56.png) - отвечает за переключение курсора мыши в режим создания SCg-контура.
   * ![tool-link](https://cloud.githubusercontent.com/assets/15002134/14853427/2c51a2d4-0c94-11e6-86da-c16aeff16f99.png) - отвечает за переключение курсора в режим создания SCg-ссылок.
+  * ![tool-undo](https://cloud.githubusercontent.com/assets/15002134/14853422/2c47c9ee-0c94-11e6-990a-4d726bce205c.png) - отвечает за отмену совершенного действия.    
+  * ![tool-redo](https://cloud.githubusercontent.com/assets/15002134/14853424/2c4d17a0-0c94-11e6-88ad-babe46a35311.png) - отвечает за возврат отмененного совершённого действия.
   * ![tool-delete](https://cloud.githubusercontent.com/assets/15002134/14769374/5984ccb8-0a5f-11e6-8f47-4a1ba4250e40.png) - отвечает за скрытие выделенного SCg-объекта с поля SCg редактора. 
   * ![tool-zoom-in](https://cloud.githubusercontent.com/assets/15002134/14769308/e93ca9d0-0a5e-11e6-91f7-bbb831f17dc6.png) - отвечает за масштабирование изображения(увеличивает картинку).
   * ![tool-zoom-out](https://cloud.githubusercontent.com/assets/15002134/14769309/eb0178a4-0a5e-11e6-83f4-d860d7510124.png)-отвечает за масштабирование изображения(уменьшает картинку).
@@ -31,9 +33,7 @@
 
 
    При создании нового объекта в панели инструментов появляются и становятся доступными следующие кнопки:
- 
-  * ![tool-undo](https://cloud.githubusercontent.com/assets/15002134/14853422/2c47c9ee-0c94-11e6-990a-4d726bce205c.png) - отвечает за отмену совершенного действия.    
-  * ![tool-redo](https://cloud.githubusercontent.com/assets/15002134/14853424/2c4d17a0-0c94-11e6-88ad-babe46a35311.png) - отвечает за возврат отмененного совершённого действия.    
+     
   * ![tool-change-idtf](https://cloud.githubusercontent.com/assets/15002134/14769411/4d2af0ea-0a60-11e6-9604-c600298d14e6.png)-отвечает за задание идентификатора SCg-узлу/SCg-контуру.
   * ![tool-change-type](https://cloud.githubusercontent.com/assets/15002134/14853419/2c2c78ba-0c94-11e6-9aac-8dc128d0322c.png) - отвечает за изменение типа SCg-узла/SCg-дуги.
   * ![tool-set-content](https://cloud.githubusercontent.com/assets/15002134/14853426/2c4e1b1e-0c94-11e6-86d6-ac24dba8e75d.png) - отвечает за задание содержимого SCg-ссылки.  
