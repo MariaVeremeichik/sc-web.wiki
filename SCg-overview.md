@@ -22,7 +22,7 @@
 | :------------- | :--------- |
 |![keyboard](https://cloud.githubusercontent.com/assets/15002134/14769302/dc2da438-0a5e-11e6-8235-66e11bc9cc59.png)| `отвечает за открытие и скрытие расширенной панели инструментов.`|
 |![tool-select](https://cloud.githubusercontent.com/assets/15002134/14769306/e56e5902-0a5e-11e6-8ad7-5db70b7259de.png)| `отвечает за переключение курсора мыши в режим выделения/создания узлов/ установка однотипных элементов.`|
-| ![tool-pair](https://cloud.githubusercontent.com/assets/15002134/14769305/e3d501cc-0a5e-11e6-9dda-5a72d8eb08b5.png)|`отвечает за переключение курсора мыши в режим создания SCg-дуг.`|
+|![tool-pair](https://cloud.githubusercontent.com/assets/15002134/14769305/e3d501cc-0a5e-11e6-9dda-5a72d8eb08b5.png)|`отвечает за переключение курсора мыши в режим создания SCg-дуг.`|
 | ![tool-bus](https://cloud.githubusercontent.com/assets/15002134/14769303/df63a2f6-0a5e-11e6-83f6-930911bf4519.png)| `отвечает за переключение курсора мыши в режим создания SCg-шин.`|
 | ![tool-contour](https://cloud.githubusercontent.com/assets/15002134/14769331/4172b810-0a5f-11e6-8ae6-d516e2306f56.png)| `Отвечает за переключение курсора мыши в режим создания SCg-контура.`|
 | ![tool-link](https://cloud.githubusercontent.com/assets/15002134/14853427/2c51a2d4-0c94-11e6-86da-c16aeff16f99.png)| `отвечает за переключение курсора в режим создания SCg-ссылок.`|
