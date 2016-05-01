@@ -14,3 +14,9 @@
 ![default](https://cloud.githubusercontent.com/assets/15002134/14938353/642f321a-0f29-11e6-8e98-4dddb997f524.jpg)
  3. Чтобы удалить SCg-шину необходимо нажать на клавишу с изображением ![tool-delete](https://cloud.githubusercontent.com/assets/15002134/14769374/5984ccb8-0a5f-11e6-8f47-4a1ba4250e40.png) или использовать "горячую" клавишу "Del".
 ![nobus](https://cloud.githubusercontent.com/assets/15002134/14938383/1388ba1a-0f2a-11e6-86be-70e6a6932cee.jpg)
+* Изменение положения SCg-шины.
+  1. Переключить курсор в режим создания/выделения SCg-объектов. Сделать это можно кликнув левой кнопкой мыши по клавише с изображением ![tool-select](https://cloud.githubusercontent.com/assets/15002134/14769306/e56e5902-0a5e-11e6-8ad7-5db70b7259de.png) или же использовав "горячую" клавишу "1".
+  2. Выделить необходимую SCg-шину кликнув по ней один раз левой кнопкой мыши. Выделенная SCg-шина окрасится в красный цвет.
+![scg-bus](https://cloud.githubusercontent.com/assets/15002134/14943247/314f3e22-0fdc-11e6-8e7d-51693dd41e91.jpg)
+  3. Для того, чтобы изменить положение необходимо потянуть за точку ![default](https://cloud.githubusercontent.com/assets/15002134/14943248/33854e48-0fdc-11e6-898d-6aa8aef0f638.jpg) кликнув по ней один раз левой кнопкой мыши. Таким образом можно изменять и длину, и положение SCg-шины на рабочем поле SCg-редактора.
+ ![changescg-bus](https://cloud.githubusercontent.com/assets/15002134/14943280/de13b714-0fdc-11e6-949e-cf8483b7261b.jpg)
